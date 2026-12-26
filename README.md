@@ -30,6 +30,8 @@ pip install -r requirements.txt
 python usb_lock_gui_autodetect.py
 ```
 
+For Windows `.exe` packaging and installing into `C:\Program Files`, see the **[Windows Installation Guide](WINDOWS_INSTALL_GUIDE.md)**.
+
 1. Insert a USB drive (or click **Browse...** to choose its folder)
 2. Run the tool
 3. Select the USB drive, set the container name, size (MB), and password
